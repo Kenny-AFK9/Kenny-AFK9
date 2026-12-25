@@ -27,13 +27,17 @@ I am currently looking for my first professional opportunity in data analytics. 
 
 ## Projects
 
+### [Customer Churn Prediction](https://github.com/Kenny-AFK9/customer-churn-prediction)
+
+Customer churn prediction using Python and machine learning. Includes data analysis, feature engineering, model optimization, and business recommendations.
+
+### [Yandex Afisha User Loyalty](https://github.com/Kenny-AFK9/yandex-afisha-user-loyalty)
+
+Analysis of customer loyalty and repeat purchases using Yandex Afisha order data.
+
 ### [User Age Group Prediction](https://github.com/Kenny-AFK9/user-age-group-prediction)
 
-Predicting user age groups based on online activity. The project includes exploratory data analysis, feature engineering, multiclass classification, and model evaluation.
-
-### Customer Churn Prediction
-
-Predicting which customers are likely to leave a company. The project includes data analysis, feature selection, model training, hyperparameter tuning, and performance evaluation.
+Predicting user age groups based on online activity using multiclass classification and machine learning.
 
 ## Education
 
