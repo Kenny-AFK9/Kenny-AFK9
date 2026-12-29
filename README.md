@@ -24,20 +24,7 @@ I am currently looking for my first professional opportunity in data analytics. 
 - **Statistics:** Statistical Analysis, Hypothesis Testing
 - **Tools:** Git, GitHub, Jupyter Notebook, VS Code
 - **AI Tools:** Generative AI, Prompt Engineering
-
-## Projects
-
-### [Customer Churn Prediction](https://github.com/Kenny-AFK9/customer-churn-prediction)
-
-Customer churn prediction using Python and machine learning. Includes data analysis, feature engineering, model optimization, and business recommendations.
-
-### [Yandex Afisha User Loyalty](https://github.com/Kenny-AFK9/yandex-afisha-user-loyalty)
-
-Analysis of customer loyalty and repeat purchases using Yandex Afisha order data.
-
-### [User Age Group Prediction](https://github.com/Kenny-AFK9/user-age-group-prediction)
-
-Predicting user age groups based on online activity using multiclass classification and machine learning.
+- **AI & LLM:** RAG, Embeddings, Semantic Search, Ollama, Streamlit, Prompt Engineering
 
 ## Education
 
